@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Leitura Perigosa</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: linear-gradient(145deg, #ff7eb3, #ff758c);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: 'Comic Sans MS', 'Chalkboard SE', cursive, sans-serif;
+            padding: 1.5rem;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.2);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-radius: 60px 20px 60px 20px;
+            box-shadow: 0 25px 40px rgba(0, 0, 0, 0.3), 0 0 0 2px rgba(255, 255, 255, 0.3);
+            padding: 3rem 2.5rem;
+            max-width: 700px;
+            width: 100%;
+            text-align: center;
+            transition: transform 0.3s ease;
+            border: 2px solid rgba(255, 255, 255, 0.4);
+        }
+
+        .card:hover {
+            transform: scale(1.02) rotate(-1deg);
+        }
+
+        h1 {
+            font-size: 3.5rem;
+            font-weight: 900;
+            color: #fff;
+            text-shadow: 4px 4px 0 #b30047, 8px 8px 0 rgba(0, 0, 0, 0.2);
+            letter-spacing: 2px;
+            word-break: break-word;
+        }
+
+        .emoji-big {
+            font-size: 5rem;
+            display: block;
+            margin: 0.5rem 0 1rem;
+            filter: drop-shadow(0 8px 12px rgba(0, 0, 0, 0.2));
+        }
+
+        @media (max-width: 480px) {
+            h1 {
+                font-size: 2.8rem;
+            }
+            .card {
+                padding: 2rem 1.2rem;
+            }
+            .emoji-big {
+                font-size: 3.8rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <span class="emoji-big">🌈</span>
+        <h1>SE VOCÊ ESTÁ LENDO,<br>VOCÊ É GAY</h1>
+    </div>
+
+</body>
+</html>
